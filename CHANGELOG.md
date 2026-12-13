@@ -1,3 +1,10 @@
+# 2026-12-13 — v3.6.174 · 3.6 / 3.7 통합 테스트 버전
+
+- 3.6 일반용·3.7 초보자용을 Windows x64 MSI 하나로 통합했습니다. 설치 파일과 사진 가이드는 [GitHub Releases](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.174)에서 받으세요.
+- 기존 3.6 및 3.7 폴더와 MSIX 앱 저장 위치를 인식합니다. 여러 폴더가 있으면 사용자가 하나를 고르며, 설정을 백업한 뒤 새 런처가 모델과 문서 목록을 확인합니다.
+- Radeon RX 9070 XT 16GB에서 Strata UD-IQ4_XS와 WMMA, Radeon AI PRO R9700 32GB에서 LM Studio IQ4_XS를 지원합니다. 기본 64K와 지원 환경에서 128K를 선택할 수 있습니다.
+- 모델과 Hermes 창의 상태를 따로 표시하고, 대화 창을 다시 열 수 있게 했습니다. [전체 안내](RELEASE_NOTES_v3.6.174.md)
+
 # 2026-10-15 — v3.6.114 / v3.7.51
 
 - 런처에서 모델을 변경하고 AI를 껐다 켜도 Hermes Desktop에 이전 모델 선택이 남던 문제를 수정했습니다.
