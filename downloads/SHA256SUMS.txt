@@ -1,3 +1,3 @@
 4bc6cd78b8730d4fd7dcd08ffe48ce19800cf359c6ac3aecb4c6d1dafadb0620  AI_Agent_3.6.174_x64.zip
 678a8f18b3c6fde5cc821dbc89027e43d6f92b6af2614ebc5869578a2cacc379  AI_Agent_3.6.174_x64.msi
-c9b40a46ff7e38880b6b9525373a6de9fdea307809a795d06998aa3c91721c04  AI_PC_Launcher_3.6.174_Guide.ko.zip
+f1d71925c2132b71041cf837c942efe18a2b04262cc74c059feae75eeea477e5  AI_PC_Launcher_3.6.174_Guide.ko.zip
