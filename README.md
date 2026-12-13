@@ -1,14 +1,14 @@
-# AI PC Launcher
+# <img src="docs/images/assistant.png" width="48" height="48" alt=""> AI PC Launcher
 
 **AMD PC에서 로컬 AI를 설치하고 Hermes로 대화하는 Windows 런처입니다.** 기존 AI One-touch **v3.6 일반용**과 **v3.7 초보자용**을 하나로 합쳤습니다. 어느 버전을 쓰셨든 설치 파일은 같습니다.
 
-[**Windows x64 설치 파일 받기 (MSI · 219MB)**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.174/AI_Agent_3.6.174_x64.msi)　·　[**설치·사용 가이드 보기**](docs/README.md)　·　[사진 포함 가이드 받기 (HTML)](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.174/AI_PC_Launcher_3.6.174_Guide.ko.html)
+[**Windows x64 설치 파일 받기 (MSI · 219MB)**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.176/AI_Agent_3.6.176_x64.msi)　·　[**설치·사용 가이드 보기**](docs/README.md)　·　[사진 포함 가이드 받기 (HTML)](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.176/AI_PC_Launcher_3.6.176_Guide.ko.html)
 
-**`AI_Agent_3.6.174_x64.msi`**를 실행한 뒤 시작 메뉴에서 **AI Agent**를 여세요. 압축을 풀 필요는 없습니다.
+**`AI_Agent_3.6.176_x64.msi`**를 실행한 뒤 시작 메뉴에서 비서 아이콘이 있는 **AI Agent**를 여세요. 압축을 풀 필요는 없습니다.
 
-[GitHub Releases](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.174)　·　[SHA-256 확인](downloads/SHA256SUMS.txt)　·　[3.6.174 변경 사항](docs/releases/v3.6.174.md)　·　[전체 변경 내역](CHANGELOG.md)
+[GitHub Releases](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.176)　·　[SHA-256 확인](downloads/SHA256SUMS.txt)　·　[3.6.176 변경 사항](docs/releases/v3.6.176.md)　·　[전체 변경 내역](CHANGELOG.md)
 
-> **3.6.174 · 통합 테스트 버전** | Windows x64 · AMD CPU용 · 서명되지 않은 MSI입니다. 조직이나 Windows가 차단하면 보안 설정을 바꾸지 마세요. 오른쪽 **Code → Download ZIP**은 설치 파일이 아닙니다.
+> **3.6.176 · 통합 테스트 버전** | Windows x64 · AMD CPU용 · 서명되지 않은 MSI입니다. 조직이나 Windows가 차단하면 보안 설정을 바꾸지 마세요. 오른쪽 **Code → Download ZIP**은 설치 파일이 아닙니다.
 
 ![AI PC Launcher 홈 — 현재 모델과 실행 상태, AI 켜기, Hermes 열기](docs/images/home.png)
 
@@ -45,6 +45,10 @@
 | 외부 모델 연결 | **모델 → Cloud API**에서 주소·모델·키를 입력하고 연결을 확인합니다. |
 | 한국어·추론·팬 설정 | **홈 → 언어 · 추론 설정**에서 한국어 우선과 지원 모델의 혼용 보정을, **실행 세부 정보**에서 팬 소음 옵션을 확인합니다. |
 | 메신저·스킬 | **연결 · 도구**에서 Telegram, Discord, Slack 또는 웹 검색·문서 도구와 스킬을 설정합니다. |
+
+## 다운로드가 느린가요?
+
+**처음 설치하기 → 설치 상태**에서 **받은 용량**이 늘고 있으면 그대로 두세요. LM Studio의 **전송 대기 중**은 취소가 아닙니다. 3.6.176에서는 다운로드 시간이 길다는 이유로 중단하지 않습니다. [대기 화면과 해결 방법](docs/README.md#download)
 
 ## 설치가 막혔나요?
 

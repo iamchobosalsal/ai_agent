@@ -1,12 +1,12 @@
 # AI PC Launcher 다운로드
 
-[**Windows x64 설치 파일 받기 (MSI · 219MB)**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.174/AI_Agent_3.6.174_x64.msi)　·　[**설치·사용 가이드 보기**](../docs/README.md)　·　[사진 포함 가이드 받기 (HTML)](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.174/AI_PC_Launcher_3.6.174_Guide.ko.html)
+[**Windows x64 설치 파일 받기 (MSI · 219MB)**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.176/AI_Agent_3.6.176_x64.msi)　·　[**설치·사용 가이드 보기**](../docs/README.md)　·　[사진 포함 가이드 받기 (HTML)](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.176/AI_PC_Launcher_3.6.176_Guide.ko.html)
 
-**`AI_Agent_3.6.174_x64.msi`**를 실행한 뒤 시작 메뉴에서 **AI Agent**를 여세요. 압축을 풀 필요는 없습니다.
+**`AI_Agent_3.6.176_x64.msi`**를 실행한 뒤 시작 메뉴에서 **AI Agent**를 여세요. 압축을 풀 필요는 없습니다.
 
 가이드는 내려받은 HTML 파일을 브라우저에서 열면 사진과 설명을 오프라인으로 볼 수 있습니다.
 
-[GitHub Releases](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.174)　·　[SHA-256 확인](SHA256SUMS.txt)　·　[3.6.174 변경 사항](../docs/releases/v3.6.174.md)　·　[전체 변경 내역](../CHANGELOG.md)
+[GitHub Releases](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.176)　·　[SHA-256 확인](SHA256SUMS.txt)　·　[3.6.176 변경 사항](../docs/releases/v3.6.176.md)　·　[전체 변경 내역](../CHANGELOG.md)
 
 기존 3.6 일반용과 3.7 초보자용 모두 같은 설치 파일을 사용합니다. **Code → Download ZIP**은 저장소 전체를 받는 메뉴입니다. 설치하려면 위의 **Windows x64 설치 파일 받기**를 누르세요.
 
