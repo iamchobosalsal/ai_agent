@@ -42,7 +42,8 @@ models/
 Thumbs.db
 Desktop.ini
 
-# Published installer files included in Code > Download ZIP.
-# Keep this exception last so the public certificate and packaged binaries are included.
+# Preserve legacy download folders. Publish new installers and guides in Releases.
 !downloads/
 !downloads/**
+/downloads/*.zip
+/downloads/*.msi
