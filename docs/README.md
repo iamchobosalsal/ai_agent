@@ -1,8 +1,8 @@
 # AI PC Launcher 3.6.174 설치 및 사용 가이드
 
-[사진 포함 가이드 받기 (.zip)](https://github.com/iamchobosalsal/ai_agent/raw/4e02e202e72985247a2a9318aee5e8b15279e9ee/downloads/AI_PC_Launcher_3.6.174_Guide.ko.zip) · [릴리스 정보](releases/v3.6.174.md)
+[**Windows x64 설치 파일 받기 (ZIP · 218MB)**](https://github.com/iamchobosalsal/ai_agent/raw/51d27b97c5b286cbfb5d5bfefb69964323721c7f/downloads/AI_Agent_3.6.174_x64.zip) · [사진 포함 가이드 받기 (ZIP)](https://github.com/iamchobosalsal/ai_agent/raw/d74934c995c0ac6c125a40b2148ae502afbf3ce2/downloads/AI_PC_Launcher_3.6.174_Guide.ko.zip) · [파일 검증값](../downloads/SHA256SUMS.txt)
 
-> **3.6.174 MSI는 아직 공개되지 않았습니다.** 위 ZIP은 사진이 포함된 가이드입니다. 압축을 풀고 HTML 파일을 여세요.
+설치 ZIP에는 MSI가, 가이드 ZIP에는 사진을 포함한 HTML 파일이 들어 있습니다. 각각 압축을 모두 풀고 여세요.
 
 **3.6 일반용과 3.7 초보자용이 하나로 합쳐졌습니다.** 예전에 3.7을 쓰셨어도 3.6.174 설치 파일을 받으시면 됩니다. 메뉴와 설치 파일이 하나가 된 것이며 두 폴더의 자료를 자동으로 합치지는 않습니다.
 
@@ -18,7 +18,7 @@
 ## 설치 전 확인
 
 - **환경:** Windows 64비트(x64), AMD CPU용입니다. GPU와 시스템 메모리에 따라 추천 모델과 실행 방식이 달라집니다.
-- **설치 파일:** 배포용 설치 파일 이름은 **`AI_Agent_3.6.174_x64.msi`**입니다. 소스 코드 ZIP이나 안내서 ZIP은 설치 파일이 아닙니다.
+- **설치 파일:** 위의 **Windows x64 설치 파일 받기**를 눌러 `AI_Agent_3.6.174_x64.zip`을 받으세요. 압축을 풀면 `AI_Agent_3.6.174_x64.msi`가 나옵니다.
 - **인터넷과 공간:** MSI에는 대형 모델이 들어 있지 않습니다. 처음 설치할 때 엔진·모델·Hermes를 별도로 받습니다. 모델 다운로드 용량 외에 설치와 변환에 쓸 여유 공간도 확보하세요.
 - **보안:** 이 테스트용 MSI는 코드 서명되지 않았습니다. 배포 출처와 [릴리스 정보](releases/v3.6.174.md)의 SHA-256을 확인하세요. Windows나 회사 보안 정책에서 차단하면 설정을 바꾸지 말고 배포 담당자에게 문의하세요.
 
