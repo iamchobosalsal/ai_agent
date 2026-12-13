@@ -2,9 +2,11 @@
 
 **AMD PC에서 로컬 AI를 설치하고 Hermes로 대화하는 Windows 런처입니다.** 기존 AI One-touch **v3.6 일반용**과 **v3.7 초보자용**을 하나로 합쳤습니다. 어느 버전을 쓰셨든 설치 파일은 같습니다.
 
-[**Windows x64 설치 파일 받기 (.msi)**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.174/AI_Agent_3.6.174_x64.msi)　·　[**설치·사용 가이드**](docs/README.md)　·　[사진 포함 가이드 받기 (.html)](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.174/AI_PC_Launcher_3.6.174_Guide.ko.html)
+[**설치·사용 가이드 보기**](docs/README.md)　·　[사진 포함 가이드 받기 (.zip)](https://github.com/iamchobosalsal/ai_agent/raw/4e02e202e72985247a2a9318aee5e8b15279e9ee/downloads/AI_PC_Launcher_3.6.174_Guide.ko.zip)
 
-[릴리스 v3.6.174](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.174)　·　[SHA-256 확인](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.174/SHA256SUMS.txt)　·　[변경 내역](CHANGELOG.md)
+> **3.6.174 MSI는 아직 공개되지 않았습니다.** 위 ZIP은 사진이 포함된 가이드입니다. 압축을 풀고 HTML 파일을 여세요.
+
+[3.6.174 변경 사항](docs/releases/v3.6.174.md)　·　[전체 변경 내역](CHANGELOG.md)
 
 > **3.6.174 · 통합 테스트 버전** | Windows x64 · AMD CPU용 · 서명되지 않은 MSI입니다. 조직이나 Windows가 차단하면 보안 설정을 바꾸지 마세요. 오른쪽 **Code → Download ZIP**은 설치 파일이 아닙니다.
 
