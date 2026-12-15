@@ -2,13 +2,17 @@
 
 **AMD PC에서 로컬 AI를 설치하고 Hermes로 대화하는 Windows 런처입니다.** 기존 AI One-touch **v3.6 일반용**과 **v3.7 초보자용**을 하나로 합쳤습니다. 어느 버전을 쓰셨든 설치 파일은 같습니다.
 
-[**Windows x64 설치 파일 받기 (MSI · 219MB)**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.176/AI_Agent_3.6.176_x64.msi)　·　[**설치·사용 가이드 보기**](docs/README.md)　·　[사진 포함 가이드 받기 (HTML)](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.176/AI_PC_Launcher_3.6.176_Guide.ko.html)
+[**Windows x64 설치 파일 받기 (MSI · 219MB)**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.177/AI_Agent_3.6.177_x64.msi)　·　[**설치·사용 가이드 보기**](docs/README.md)　·　[사진 포함 가이드 받기 (HTML)](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.177/AI_PC_Launcher_3.6.177_Guide.ko.html)
 
-**`AI_Agent_3.6.176_x64.msi`**를 실행한 뒤 시작 메뉴에서 비서 아이콘이 있는 **AI Agent**를 여세요. 압축을 풀 필요는 없습니다.
+**`AI_Agent_3.6.177_x64.msi`**를 실행한 뒤 시작 메뉴에서 비서 아이콘이 있는 **AI Agent**를 여세요. 압축을 풀 필요는 없습니다.
 
-[GitHub Releases](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.176)　·　[SHA-256 확인](downloads/SHA256SUMS.txt)　·　[3.6.176 변경 사항](docs/releases/v3.6.176.md)　·　[전체 변경 내역](CHANGELOG.md)
+**설치가 중간에 멈췄나요?** 먼저 [설치 이어하기](docs/README.md#resume)를 확인하세요. 이전 설정을 보관하고 새로 시작하려면 [처음부터 다시 설치](docs/README.md#fresh)를 선택하세요.
 
-> **3.6.176 · 통합 테스트 버전** | Windows x64 · AMD CPU용 · 서명되지 않은 MSI입니다. 조직이나 Windows가 차단하면 보안 설정을 바꾸지 마세요. 오른쪽 **Code → Download ZIP**은 설치 파일이 아닙니다.
+[**복구 ZIP 받기**](https://github.com/iamchobosalsal/ai_agent/releases/download/v3.6.177/AI_Agent_3.6.177_Recovery.zip) · 위와 **같은 MSI**에 한글 복구 안내문과 검증값을 넣었습니다. 설치 파일은 둘 중 하나만 받으세요.
+
+[GitHub Releases](https://github.com/iamchobosalsal/ai_agent/releases/tag/v3.6.177)　·　[SHA-256 확인](downloads/SHA256SUMS.txt)　·　[3.6.177 변경 사항](docs/releases/v3.6.177.md)　·　[전체 변경 내역](CHANGELOG.md)
+
+> **3.6.177 · 통합 테스트 버전** | Windows x64 · AMD CPU용 · 서명되지 않은 MSI입니다. 조직이나 Windows가 차단하면 보안 설정을 바꾸지 마세요. 오른쪽 **Code → Download ZIP**은 설치 파일이 아닙니다.
 
 ![AI PC Launcher 홈 — 현재 모델과 실행 상태, AI 켜기, Hermes 열기](docs/images/home.png)
 
@@ -18,7 +22,8 @@
 | --- | --- |
 | 새 PC에 처음 설치 | MSI 실행 → 시작 메뉴에서 **AI Agent** 열기 → **처음 설치 → 설치 시작** → **홈 → AI 켜기**. [화면 보며 설치하기](docs/README.md#new) |
 | 3.6 또는 3.7 사용 중 | 작업 저장 → 기존 **AI 끄기** → 트레이 앱 종료 → 새 MSI 설치 → **기존 데이터 유지하고 업데이트**. [이전 설정 이어 쓰기](docs/README.md#upgrade) |
-| 이미 모델이 준비됨 | **홈 → AI 켜기**. 대화 창을 닫았으면 오른쪽 위 **Hermes 열기**. [첫 대화 해 보기](docs/README.md#start) |
+| 모델은 있지만 Hermes가 없음 | **처음 설치하기 → 설치 상태**에서 **Hermes만 설치**가 보이면 선택하세요. |
+| 모델과 Hermes 모두 준비됨 | **홈 → AI 켜기**. 대화 창을 닫았으면 오른쪽 위 **Hermes 열기**. [첫 대화 해 보기](docs/README.md#start) |
 
 > **기존 런처를 먼저 지우지 마세요.** 통합되는 것은 프로그램입니다. 같은 Windows 계정에서 이전 폴더 하나를 선택하며, 3.6과 3.7의 데이터를 합치거나 새 위치로 복사하지 않습니다. 특히 예전 MSIX 앱의 저장 폴더를 쓰는 동안 그 앱을 삭제하거나 초기화하지 마세요.
 
@@ -48,7 +53,7 @@
 
 ## 다운로드가 느린가요?
 
-**처음 설치하기 → 설치 상태**에서 **받은 용량**이 늘고 있으면 그대로 두세요. LM Studio의 **전송 대기 중**은 취소가 아닙니다. 3.6.176에서는 다운로드 시간이 길다는 이유로 중단하지 않습니다. [대기 화면과 해결 방법](docs/README.md#download)
+**처음 설치하기 → 설치 상태**에서 **받은 용량**이 늘고 있으면 그대로 두세요. LM Studio의 **전송 대기 중**은 취소가 아닙니다. 3.6.176부터는 다운로드 시간이 길다는 이유로 중단하지 않습니다. [대기 화면과 해결 방법](docs/README.md#download)
 
 ## 설치가 막혔나요?
 
